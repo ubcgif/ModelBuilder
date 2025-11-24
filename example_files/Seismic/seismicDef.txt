@@ -1,0 +1,6 @@
+LITHID	ROCKTYPE	% COMMENTS (OPTIONAL)
+1	AA	% Croydon Volcanics
+2	BB	% Eromanga
+3	CC	% Langlovale
+4	AB	% Middle crust
+5	CD	% fill
